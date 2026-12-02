@@ -18,6 +18,9 @@ Any commercial entity or state agency seeking to construct, test, prototype, or 
 ## 4. INFRINGEMENT LITIGATION
 Any unauthorized utilization of the conceptual frameworks or technical parameters disclosed herein will be interpreted as a direct breach of international intellectual property rights and will be aggressively prosecuted in accordance with global patent priority frameworks and international IP litigation standards.
 
+## **Note for Venture Capital Investors & Accelerators (including Y Combinator):**  
+* The commercial royalty and consultancy terms outlined above serve strictly as a baseline protective measure against unauthorized third-party misappropriation. Upon securing institutional venture funding or accelerator acceptance, all intellectual property (IP) rights, licensing terms, and royalties are fully negotiable and may be waived, restructured, or converted into standard founder equity within a newly formed corporate entity (such as a Delaware C-Corp) by mutual agreement (see `CONTRIBUTING_&_SPONSORS_GUIDE.md` for details).
+
 # ПРОПРІЄТАРНА ЛІЦЕНЗІЯ НА РОЗКРИТТЯ АРХІТЕКТУРИ (PADL-BEAMFLIGHT-2026)
 
 **Авторське право (c) 2026 Олександр Анучін (humsys-Ua). Усі глобальні права захищено.**
@@ -37,3 +40,7 @@ Any unauthorized utilization of the conceptual frameworks or technical parameter
 
 ## 4. СУДОВЕ ПЕРЕСЛІДУВАННЯ ПОРУШЕНЬ
 Будь-яке несанкціоноване використання концептуальних моделей або технічних параметрів, розкритих у цьому документі, буде розцінено як пряме порушення міжнародних прав інтелектуальної власності та буде жорстко переслідуватися в судовому порядку відповідно до світових систем патентного пріоритету та міжнародних стандартів судочинства у сфері IP.
+
+## Примітка для венчурних інвесторів та акселераторів (зокрема Y Combinator):
+
+* Зазначені вище умови роялті є базовим захистом від несанкціонованого копіювання третіми особами і можуть бути повністю переглянуті, скасовані або конвертовані в акціонерний капітал (Equity) новоствореної компанії (наприклад, Delaware C-Corp) за взаємною згодою при залученні інституційного фінансування (детальніше див. `CONTRIBUTING_&_SPONSORS_GUIDE.md`).
