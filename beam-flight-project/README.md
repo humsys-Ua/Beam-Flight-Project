@@ -83,6 +83,9 @@ This repository is an **Open Architectural Disclosure** published exclusively to
 
 Any commercial replication, manufacturing, or deployment requires a signed bilateral agreement ensuring a **1.5%–3.0% gross revenue royalty** (extending to legal heirs) and engagement of the Author as **Chief Conceptual Architect**.
 
+## Note for Venture Capital Investors & Accelerators (including Y Combinator):
+
+* The commercial royalty and consultancy terms outlined above serve strictly as a baseline protective measure against unauthorized third-party misappropriation. Upon securing institutional venture funding or accelerator acceptance, all intellectual property (IP) rights, licensing terms, and royalties are fully negotiable and may be waived, restructured, or converted into standard founder equity within a newly formed corporate entity (such as a Delaware C-Corp) by mutual agreement (see `CONTRIBUTING_&_SPONSORS_GUIDE.md` for details).
 ---
 ---
 
@@ -170,3 +173,7 @@ Any commercial replication, manufacturing, or deployment requires a signed bilat
 Цей репозиторій є **Відкритим Архітектурним Розкриттям**, опублікованим виключно для фіксації світового наукового та концептуального пріоритету Автора (**Олександра Анучіна**). **Проєкт НЕ є open-source або суспільним надбанням (ліцензії MIT, Apache, GPL та CC BY є прямо недійсними).**
 
 Будь-яке комерційне відтворення, виробництво чи впровадження вимагає укладання двостороннього договору з виплатою **1.5%–3.0% роялті від валового доходу** (з поширенням на спадкоємців) та залученням Автора як **Головного концептуального архітектора**.
+
+## Примітка для венчурних інвесторів та акселераторів (зокрема Y Combinator): 
+
+* Зазначені вище умови роялті є базовим захистом від несанкціонованого копіювання третіми особами і можуть бути повністю переглянуті, скасовані або конвертовані в акціонерний капітал (Equity) новоствореної компанії (наприклад, Delaware C-Corp) за взаємною згодою при залученні інституційного фінансування (детальніше див. `CONTRIBUTING_&_SPONSORS_GUIDE.md`).
