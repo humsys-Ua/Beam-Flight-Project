@@ -35,7 +35,7 @@ Upon clearing the lower atmosphere at 12 km, the UABC vehicle transitions from t
 ### 3.1. 4+ Ring Spatial Power Grid
 The orbital segment comprises a baseline configuration of 4+ concentric rings deployed at a uniform LEO altitude of 500 km.
 - **Alternating Reverse Kinematics:** To completely eliminate time-consuming and structurally stressful turnaround maneuvers in the upper atmosphere, every adjacent ring operates in a strictly opposite rotational direction relative to its neighbor (Ring 1: East, Ring 2: West, Ring 3: East, Ring 4: West, etc.). The tracks have an orbital inclination of $\pm 15.0^{\circ}$ to $\pm 65.0^{\circ}$, focusing 100% of their operational footprint strictly over populated landmasses, completely bypassing the unpopulated Polar caps.
-- **Day-to-Night Energy Transit:** Energy circulates dynamically across the constellation via Inter-Satellite Laser Power Links (ISLPL) with 99.9% transmission efficiency. The first 8 master platforms (weighing 72.5 Metric Tons each) feature massive onboard SCES-O graphene-cell batteries to act as an orbital master fuse. The subsequent 82 optimized relay satellites are stripped of heavy battery cells, dropping their weight to just 28.4 Metric Tons. Cross-ring commutation follows a strict "Make-Before-Break" protocol with absolute $0.000\text{-second}$ power transit latency.
+* **Day-to-Night Swarm Energy Transit:** All constellation nodes are standardized at 1,200 kg wet mass without heavy onboard battery banks, operating strictly as real-time optical power relays. Energy harvested on the sunlit arc circulates dynamically across the constellation via Inter-Satellite Laser Power Links (ISLPL) with 99.9% transmission efficiency directly to active dispatcher nodes. Cross-ring commutation follows a strict "Make-Before-Break" protocol with absolute \(0.000\text{-second}\) power transit latency.
 
 ## 4. HYPERSONIC MHD DECELERATION & CONTACTLESS COMBINED LANDING
 When approaching the destination hub, the vehicle executes a multi-stage deceleration and landing sequence to eliminate friction-based hardware wear.
@@ -80,7 +80,7 @@ The system integrates an autonomous safety network for flight anomalies:
 - **Emergency Regenerative Glide Protocol (ERGP):** Activates within ≤ 1.2 ms upon beam loss, utilizing ballistic lift re-routing and ReBCO superconducting coils to harvest up to 21.8 MW of clean power, alongside terminal capsule escape mechanisms for passenger units.
 
 ## 8. SPACE POWER GRID FINANCIAL CAPEX MODEL
-The foundational orbital segment deployment budget for the first 8 heavy satellites is set at **\$231.0 Million USD**:
+• The foundational orbital segment deployment budget for the first 8 unified 1,200 kg relay satellites is set at $231.0 Million USD:
 - **R&D and Lead Prototype Node:** \$45.0 Million USD.
 - **Serial Satellite Production:** \$126.0 Million USD (7 units at \$18.0 Million USD each, broken down into laser cores, energy subsystems, solar wings, and avionics/propulsion).
 - **Launch Logistics:** \$60.0 Million USD (3 dedicated heavy rideshare missions).
@@ -122,7 +122,7 @@ The foundational orbital segment deployment budget for the first 8 heavy satelli
 ### 3.1. Орбітальна енергомережа «Power-net» 4+ кілець
 Космічний сегмент представлений базовою конфігурацією з 4+ концентричних паралельних кілець, розгорнутих на єдиній висоті низької навколоземної орбіти (LEO) 500 км.
 - **Шахматна реверсивна кінематика:** Для повного виключення тривалих і конструктивно небезпечних маневрів розвороту капсули у верхніх шарах атмосфери, кожне суміжне кільце в матриці обертається у суворо протилежному напрямку відносно свого сусіда (Кільце 1: на Схід, Кільце 2: на Захід, Кільце 3: на Схід, Кільце 4: на Захід і т.д.). Орбітальний нахил становить від $\pm 15.0^{\circ}$ до $\pm 65.0^{\circ}$, що фокусує 100% покриття виключно над заселеною сушею, повністю ігноруючи полярні шапки.
-- **Транзит енергії «День–Ніч»:** Енергія динамічно циркулює по сузір'ю через міжсупутникові лазерні канали (ISLPL) з ККД 99.9%. Перші 8 важких платформ (масою по 72.5 т) оснащені графен-сотовими акумуляторами SCES-O і виконують роль головного орбітального запобіжника. Наступні 82 супутники повністю полегшені (до 28.4 т) за рахунок відсутності масивних батарей і працюють у режимі прямої ретрансляції. Комутація між кільцями та супутниками відбувається за протоколом *Make-Before-Break* із абсолютною затримкою перемикання **0.000 секунд**.
+* **Ройовий транзит енергії «День–Ніч»:** Усі супутники сузір'я уніфіковані за масою (1200 кг) і не несуть важких акумуляторних батарей, працюючи виключно як оптичні ретранслятори в реальному часі. Енергія, зібрана на сонячному боці орбіти, миттєво передається ланцюжком через міжсупутникові лазерні канали (ISLPL) із ККД 99.9% на активний супутник-диспетчер. Комутація між кільцями відбувається за протоколом Make-Before-Break із абсолютною затримкою перемикання 0.000 секунд.
 
 ## 4. ГІПЕРЗВУКОВЕ МГД-СПОВІЛЬНЕННЯ ТА БЕЗКОНТАКТНА КОМБІНОВАНА ПОСАДКА
 При підльоті до логістичного хабу призначення апарат реалізує багатоешелонний цикл гальмування та уловлювання, що повністю нівелює механічний знос посадкових вузлів.
@@ -167,7 +167,7 @@ The foundational orbital segment deployment budget for the first 8 heavy satelli
 - **Протокол аварійного рекуперативного планування (ПАРП / ERGP):** Активується бортовим комп'ютером за ≤ 1.2 мс у разі невідновної втрати лазерного променя в мезосфері. Капсула використовує геометричну аеродинамічну якість (L/D ≥ 1.45) для переходу в режим рикошетуючого планування (skip-glide), а котушки ReBCO генерують до 21.8 МВт чистої рекуперативної потужності для живлення бортових систем. Для пасажирського класу Gamma за ≤ 12 мс спрацьовує автоматичний відстріл капсули від моторного відсіку за допомогою порохових прискорювачів із подальшим розгортанням трисекційного параплана на швидкості Мах 1.8.
 
 ## 8. ФІНАНСОВА CAPEX-МОДЕЛЬ ОРБІТАЛЬНОГО СЕГМЕНТА СИСТЕМИ
-Загальний обсяг капітальних витрат (CapEx) для розгортання першого базового кільця з 8 важких супутників SLO угруповання «Power-net» становить **\$231.0 млн USD**:
+• Загальний обсяг капітальних витрат (CapEx) для розгортання першого базового кільця з 8 уніфікованих супутників-ретрансляторів масою по 1200 кг становить $231.0 млн USD:
 - **НДДКР та головний вузол-прототип:** \$45.0 млн USD (проектування та первинні випробування).
 - **Серійне виробництво супутників:** \$126.0 млн USD (7 платформ за ціною \$18.0 млн за одиницю). Юніт-вартість серійного апарату складається з: лазерної OPA-матриці та оптики дзеркал — \$7.2 млн (40%), підсистеми накопичення енергії SCES-O та надпровідних шин — \$4.5 млн (25%), 5-перехідних сонячних крил — \$2.7 млн (15%), конструкції та кріогенних контурів Брейтона — \$3.6 млн (20%).
 - **Пускова логістика:** \$60.0 млн USD (3 місії попутного rideshare-виведення важкими носіями по 2–3 супутники за один старт).
