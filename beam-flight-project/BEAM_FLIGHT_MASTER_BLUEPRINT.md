@@ -21,6 +21,8 @@
 * **Безпаливне маневрування та терморегуляція:** Корекція висоти супутників виконується тиском світла (фотонна віддача). Потужні інфрачервоні радіатори та замкнутий кріогенний контур із залишком рідкого водню ($LH_2$) забезпечують багаторазовий запас охолодження (58.8 хв роботи на сонці / 35.7 хв скидання тепла в тіні).
 * **Повна багаторазовість супутників («Космічне депо»):** Перші **8 супутників** виводяться ракетою **Falcon 9** як опорний каркас. Усі наступні супутники підіймаються на задані ешелони самостійно за методом капсули (на двигуні LTHE), герметизуючи залишок водню у контур охолодження, а для ТО штатно сідають у наземну шахту.
 
+* **Орбітальний трамплін та самовиведення супутників на LTHE (від 12 км до 500+ км):** Перші 8 опорних супутників (масою по 1200 кг) виводяться ракетою Falcon 9 на базову орбіту 500 км і формують початковий «орбітальний трамплін». Усі наступні супутники (до 90 одиниць) запускаються без ракет-носіїв — за методом капсули на власному лазерно-тепловому водневому двигуні (LTHE). На відміну від транспортних капсул, які припиняють розгін на висоті 110–115 км (швидкість ~5.15 км/с для суборбітального перельоту), при виведенні нового супутника перші 8 апаратів ведуть його лазерним променем значно довше — до набору повної першої космічної швидкості (~7.61 км/с) та виходу на цільовий ешелон 500+ км. Після досягнення орбіти кріогенні клапани герметизуються, і залишок рідкого водню (LH₂) переводиться в замкнутий контур охолодження. Для планового ТО супутник штатно гальмує і сідає у підземну шахту.
+
 ---
 
 ## 3. ГАСІННЯ ПЛАЗМИ ТА ЗЕЛЕНІ МАЯКИ (532 НМ)
@@ -91,6 +93,7 @@
 * **Propellantless Station-Keeping & Vacuum Thermal Management:** Orbital altitude is maintained via photon radiation pressure (recoil). High-capacity infrared radiators paired with a closed-loop liquid hydrogen ($LH_2$) thermal bridge provide multi-fold cooling margins for continuous 58.8-minute sunlit operations and 35.7-minute eclipse heat rejection.
 * **Full Satellite Reusability ("Space Depot"):** The first **8 satellites** are deployed via **Falcon 9** to form the baseline orbital backbone. All subsequent satellites ascend to their designated altitude shells using the capsule's own launch method (powered by onboard LTHE engines), sealing residual $LH_2$ into a closed-loop cooling circuit, and de-orbit into the subterranean shaft for maintenance.
 
+* **Orbital Springboard & LTHE Self-Deployment (12 km to 500+ km):** The initial 8 seed satellites (1,200 kg each) are deployed via Falcon 9 into a 500 km baseline orbit to establish an initial "orbital springboard." All subsequent satellites (up to 90 units) launch without chemical rockets, using the capsule's own Laser-Thermal Hydrogen Engine (LTHE) ascent method. Unlike suborbital transport capsules that terminate acceleration at 110–115 km (~5.15 km/s), a self-deploying satellite remains locked onto the beam from the initial 8-satellite springboard for an extended burn until reaching full circular orbital velocity (~7.61 km/s) and its designated 500+ km altitude shell. Once on orbit, cryogenic valves seal residual liquid hydrogen (LH₂) into a closed-loop thermal cooling circuit, while scheduled maintenance is performed via standard de-orbit recovery into the subterranean shaft.
 ---
 
 ## 3. PLASMA QUENCHING & GREEN LASER BEACONS (532 NM)
