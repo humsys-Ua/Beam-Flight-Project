@@ -45,7 +45,7 @@ $$\Delta \theta_{\text{safe}} = \frac{(1200 \cdot 15.0) + 4500}{6371000 + 500000
 - **Orbital Flight Altitude Constraint:** Strictly Uniform $500 \text{ km}$ LEO across all nodes.
 - **Geographical Latitudinal Incline Limits:** $\pm 15.0^{\circ}$ to $\pm 65.0^{\circ}$ (Bypassing North and South Poles completely, focusing 100% on populated landmasses).
 - **Inter-Thread Safe Spatial Boundary:** $\ge 22.5 \text{ km}$ linear spacing (Zero Domino Cascade Threshold).
-- **Bi-Directional Handover Latency:** $0.000 \text{ seconds}$ (Continuous cross-ring *Make-Before-Break* commutation driven by the 8 Master Buffer nodes).
+- **Bi-Directional Handover Latency:** 0.000 seconds (Continuous cross-ring Make-Before-Break commutation; initial 8 Falcon-launched nodes act as the orbital springboard for LTHE self-deployment of the remaining fleet).
 
 
 # ТЕХНІЧНА СПЕЦИФІКАЦІЯ: 4+ РЕВЕРСИВНА КОСМІЧНА ЕНЕРГОМЕРЕЖА (ОРБІТАЛЬНИЙ ЕШЕЛОН «POWER-NET»)
@@ -94,7 +94,7 @@ $$\Delta \theta_{\text{safe}} = \frac{(1200 \cdot 15.0) + 4500}{6371000 + 500000
 - **Конconstraint висоти польоту:** Суворо уніфікована орбіта $500 \text{ км}$ LEO для всіх без винятку апаратів.
 - **Діапазон географічного нахилу орбіт:** від $\pm 15.0^{\circ}$ до $\pm 65.0^{\circ}$ (Полярні шапки Північного та Південного полюсів повністю ігноруються, фокус на 100% над заселеною сушею).
 - **Безпечна просторова межа всередині нитки:** $\ge 22.5 \text{ км}$ лінійного зміщення (Поріг нульового ефекту доміно).
-- **Затримка двонаправленого хендловеру:** $0.000 \text{ секунд}$ (Безперервна міжкільцева комутація за принципом *Make-Before-Break*, що забезпечується 8 супутниками Master Buffer).
+- • **Затримка двонаправленого хендловеру:** 0.000 секунд (Безперервна міжкільцева комутація за принципом Make-Before-Break; перші 8 супутників, виведені Falcon 9, працюють як орбітальний трамплін для самовиведення решти флоту на двигунах LTHE).
 
 ---
 
