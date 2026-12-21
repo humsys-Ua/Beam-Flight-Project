@@ -1,9 +1,8 @@
 # EVOLUTION AND SCALING STRATEGY: BEAM-FLIGHT INTEGRATED INFRASTRUCTURE
 
 **Document ID:** TS-EVOLUTION-2026-004  
-**Associated Manifesto:** WP-BEAMFLIGHT-2026-001  
+**Associated Manifesto:** MASTER-BLUEPRINT-2026-V3.1  
 **Status:** Published under Strict Custom Proprietary Public Disclosure License (PADL-BEAMFLIGHT-2026)  
- 
 
 ---
 
@@ -19,18 +18,18 @@ The transport infrastructure scaling roadmap is broken down into three distinct 
 
 ## 2. ORBITAL ECHELON DEVELOPMENT & SPACE POWER GRID
 
-The orbital segment transitions systematically from isolated power nodes to a continuous planetary **Space Power Grid**, drastically shrinking the structural dead weight of individual fleet assets.
+The orbital segment transitions systematically from a single baseline ring to a multi-ring planetary **Space Power Grid**, utilizing a single unified satellite platform without heavy onboard batteries.
 
-*   **Stage 1: Baseline Failsafe Deployment (First 8 Satellites):** Launches 8 heavy master platforms weighing **72.5 Metric Tons** each. These are outfitted with high-capacity **SCES-O** graphene-cell batteries to harvest energy on the sunlit side and discharge high-power pulses to the Alpha drone during short 420-second tracking windows.
-*   **Stage 2: Closing the Global Energy Ring (Next 82 Satellites):** Following validation, the original 8 satellites are maneuvered into permanent, evenly spaced circular slots around the Earth. The fleet expands by adding 82 optimized relay satellites stripped of heavy internal battery cells, dropping their platform weight to just **28.4 Metric Tons**.
-*   **Day-to-Night Inter-Satellite Power Transit:** Energy circulates dynamically across the constellation via **Inter-Satellite Laser Power Links (ISLPL)** with 99.9% transmission efficiency. Sunlit satellites instantly route gigawatts of optical power to night-side nodes to fuel transiting UABC capsules or feed terrestrial Oasis grids.
+*   **Stage 1: Baseline Ring Deployment (First 8 Satellites):** Launches 8 unified relay satellites weighing **1,200 kg** each via Falcon 9 onto a 500 km orbit. These nodes validate real-time solar-to-laser power transit and cooperative tracking with the Alpha drone.
+*   **Stage 2: Multi-Ring Expansion & Self-Deployment (Up to 90 Satellites):** As freight and Oasis power demands grow, additional inclined and counter-rotating rings are deployed on separate altitude shells (500 / 510 / 520+ km). All subsequent **1,200 kg** satellites ascend to orbit independently using the capsule's own LTHE launch method and return to subterranean shafts for servicing.
+*   **Day-to-Night Inter-Satellite Power Transit:** Energy circulates dynamically across the constellation via **Inter-Satellite Laser Power Links (ISLPL)** with 99.9% transmission efficiency. Sunlit satellites route harvested solar power directly to night-side dispatcher nodes without intermediate battery storage.
 
-## 3. ORBITAL MASTER FUSE & SYSTEM FAILSAFE OPERATION
+## 3. SWARM REDUNDANCY & NETWORK RESILIENCE
 
-In the finalized 90-satellite configuration, the 8 legacy battery-backed platforms operate exclusively as an **orbital master fuse and backup safety buffer**.
+In the finalized 90-satellite configuration, network stability is guaranteed by mesh routing rather than heavy battery banks.
 
-*   **Interruption Protection:** If space debris, intense solar flares, or alignment anomalies momentarily disrupt the inter-satellite daylight laser loop, the automation arrays on the 8 master nodes immediately release their graphene-cell reserves directly into the power grid.
-*   **Bus Stability:** This instantaneous discharge fills power drops in real-time, holding handover commutation latency at exactly **0.000 seconds** and shielding the laser-ion thrusters on the UABC vehicles from thrust degradation.
+*   **Dynamic Path Rerouting:** If space debris, solar interference, or maintenance temporarily takes a node offline, the optical swarm automatically reroutes laser transit through adjacent satellites in the mesh with **0.000 seconds** handover latency.
+*   **Anti-Domino Spacing:** Satellites maintain a minimum linear separation of $\ge 22.5\text{ km}$ ($\Delta \theta_{\text{safe}} \approx 0.188^{\circ}$) and 10 km altitude separation between rings, preventing cascading collisions.
 
 ---
 
@@ -38,17 +37,19 @@ In the finalized 90-satellite configuration, the 8 legacy battery-backed platfor
 
 | Evolution Parameter | Phase 1 (Beam-Mini) | Phase 3 (Complete Solar Ring) | Engineering Context |
 | :--- | :---: | :---: | :--- |
-| **Active Satellites in Fleet**| 8 Units | 90 Units | Transitions to continuous un-interrupted planetary coverage |
-| **Max Satellite Platform Mass**| 72.5 Metric Tons | 28.4 Metric Tons | Drastic weight reduction via inter-satellite power loops |
-| **Onboard Bus Current** | 2.5 kA | 22.2 kA @ 100 kV | Required to drive high-capacity optical OPA laser cores |
-| **Solar Array Wing Span** | Up to 35 meters | Up to 180 meters | Ultralight perovskite thin-film mesh structures |
-| **Power Routing Protocol** | Localized Buffer | Planetary ISLPL Loop | Automated surplus power diversion to Oasis rectennas |
+| **Active Satellites in Fleet**| 8 Units | 90 Units | Transitions to continuous uninterrupted planetary coverage |
+| **Unified Satellite Mass** | **1,200 kg** | **1,200 kg** | Standardized battery-free relay platform |
+| **Energy Operation Mode** | Real-Time Relay | Real-Time Swarm Mesh | Direct sun-to-laser transit via ISLPL (99.9% efficiency) |
+| **Deployment Method** | Falcon 9 Rideshare | Self-Ascent via LTHE | Full satellite reusability ("Space Depot" cycle) |
+| **Power Routing Protocol** | Point-to-Point Link | Planetary ISLPL Loop | Automated surplus power diversion to Oasis rectennas |
 | **Capsule Active Boost Time** | 45.0 seconds | 78.5 seconds | Lengthened profile to smooth G-forces for passenger variants |
 
-# СТРАТЕГІЯ ЕВОРЛЮЦІЇ ТА МАШТАБУВАННЯ СИСТЕМИ BEAM-FLIGHT
+---
+
+# СТРАТЕГІЯ ЕВОЛЮЦІЇ ТА МАШТАБУВАННЯ СИСТЕМИ BEAM-FLIGHT
 
 **Document ID:** TS-EVOLUTION-2026-004  
-**Пов'язаний маніфест:** WP-BEAMFLIGHT-2026-001  
+**Пов'язаний маніфест:** MASTER-BLUEPRINT-2026-V3.1  
 **Статус проєкту:** Опубліковано на умовах Суворої Кастомної Пропрієтарної Ліцензії (PADL-BEAMFLIGHT-2026)  
 
 ---
@@ -57,7 +58,7 @@ In the finalized 90-satellite configuration, the 8 legacy battery-backed platfor
 
 Еволюція транспортних засобів розділена на три послідовні фази для безпечного переходу від лабораторних випробувань до глобальних пасажирських ліній.
 
-*   **Клас Alpha (Прототип "Beam-Mini"):** Стартова маса **50.0 кг** (чистого вантажу 15.0 кг). Безпілотний лабораторний демонстратор. Швидкість на ешелоні — до 5.37 Мах у перших тестах. Використовується для калібрування системи утримання променя ADAOS.
+*   **Клас Alpha (Прототип «Beam-Mini»):** Стартова маса **50.0 кг** (чистого вантажу 15.0 кг). Безпілотний лабораторний демонстратор. Швидкість на ешелоні — до 5.37 Мах у перших тестах. Використовується для калібрування системи утримання променя ADAOS.
 *   **Клас Beta (Комерційний Експрес):** Стартова маса **1.2 тонни**. Безпілотна капсула для надтермінової міжконтинентальної доставки електроніки, медикаментів та чипів. Працює на повній швидкості до 15 Мах у термосферному коридорі.
 *   **Клас Gamma (Пасажирський лайнер):** Важка капсула масою **5.5 тонн**. Обладнана автономним модулем життєзабезпечення (LSM) з 12-годинним кріогенним резервом O₂. Швидкість обмежена значенням до 7.5 Мах для забезпечення плавного профілю перевантажень (1.5G – 4G) для людей.
 
@@ -65,18 +66,18 @@ In the finalized 90-satellite configuration, the 8 legacy battery-backed platfor
 
 ## 2. ЕВОЛЮЦІЯ ОРБІТАЛЬНОГО ЕШЕЛОНУ ТА ЕНЕРГОКІЛЬЦЯ
 
-Орбітальний сегмент розвивається від локального імпульсного контуру до планетарного зацикленого **Космічного Енергокільця (Space Power Grid)**, що дозволяє радикально полегшити масу флотських одиниць.
+Орбітальний сегмент розвивається від одного базового кільця до багатокільцевого планетарного **Космічного Енергокільця (Space Power Grid)** на базі єдиної уніфікованої платформи супутника без важких батарей.
 
-*   **Етап 1: Розгортання Базового Резерву (Перші 8 супутників):** Запуск перших 8 важких платформ масою по **72.5 тонни**. Вони оснащені масивними графен-сотовими акумуляторами **SCES-O** для збору енергії на сонячній стороні планети та її імпульсного скидання на тестову капсулу Alpha під час коротких пускових вікон (420 секунд).
-*   **Етап 2: Замикання Глобального Кільця (Наступні 82 супутники):** Після завершення тестів перші 8 ШСЗ розводяться по орбіті Землі з однаковим кутовим розривом. До них додаються 82 нових полегшених супутники-ретранслятори. Вони позбавлені важких батарей і важать усього **28.4 тонни**, працюючи в режимі прямого транзиту енергії.
-*   **Транзит «День – Ніч»:** Енергія передається по лазерному колу через міжсупутникові канали (ISLPL) із ККД 99.9%. Супутники на сонячній стороні миттєво перекидають гігавати потужності на тіньову сторону для забезпечення круїзу капсул або скидання на ректени «Оазис».
+*   **Етап 1: Розгортання базового кільця (Перші 8 супутників):** Запуск 8 уніфікованих супутників-ретрансляторів масою по **1200 кг** ракетою Falcon 9 на орбіту 500 км для відпрацювання прямого транзиту сонячної енергії та трекінгу прототипу Alpha.
+*   **Етап 2: Багатокільцеве розширення та самовиведення (До 90 супутників):** У міру зростання трафіку та потреб комплексів «Оазис» розгортаються додаткові похилі та реверсивні кільця на власних висотних ешелонах (500 / 510 / 520+ км). Усі наступні супутники масою **1200 кг** виходять на орбіту самостійно за методом капсули (на двигуні LTHE), а для ТО штатно сідають у підземні шахти.
+*   **Транзит «День – Ніч»:** Енергія передається по лазерному колу через міжсупутникові канали (ISLPL) із ККД 99.9%. Супутники на сонячній стороні миттєво перекидають енергію на нічну сторону без проміжного накопичення в акумуляторах.
 
-## 3. АВАРІЙНИЙ КОНТУР ТА ФУНКЦІЯ «ЗАПОБІЖНИКА»
+## 3. РОЙОВЕ РЕЗЕРВУВАННЯ ТА СТІЙКІСТЬ МЕРЕЖІ
 
-У фінальній мережі з 90 супутників перші 8 важких платформ з акумуляторами виконують роль **головного орбітального запобіжника (Master Failsafe Buffer)**.
+У фінальній мережі з 90 супутників безперебійність живлення забезпечується ройовою маршрутизацією замість важких батарейних блоків.
 
-*   **Захист від переривання сигналу:** Якщо космічне сміття, сонячний спалах або раптовий збій трекінгу на мікросекунди блокують транзит світла по лазерному кільцю, автоматика перших 8 супутників миттєво активує розряд своїх графен-сотових накопичувачів у загальну мережу.
-*   **Стабільність шини:** Це компенсує провал потужності в реальному часі, утримуючи затримку хендловеру на відмітці **0.000 секунд**, захищаючи лазерно-іонні двигуни капсул UABC від падіння тяги.
+*   **Динамічний обхід вузлів:** Якщо космічне сміття, сонячна активність або планове ТО виводять один супутник із ладу, оптична мережа автоматично перенаправляє енергетичний потік через сусідні апарати із затримкою **0.000 секунд**.
+*   **Захист від каскадного ефекту:** Супутники в кільці утримують безпечний інтервал $\ge 22.5\text{ км}$ ($\Delta \theta_{\text{safe}} \approx 0.188^{\circ}$), а самі кільця рознесені по висоті з кроком 10 км, що виключає ризик зіткнень.
 
 ---
 
@@ -84,11 +85,11 @@ In the finalized 90-satellite configuration, the 8 legacy battery-backed platfor
 
 | Параметр еволюції | Фаза 1 (Beam-Mini) | Фаза 3 (Повне Кільце) | Інженерне обґрунтування |
 | :--- | :---: | :---: | :--- |
-| **Кількість супутників** | 8 одиниць | 90 одиниць | Перехід до безперервного планетарного транзиту |
-| **Макс. вага супутника** | 72.5 тонн | 28.4 тонни | Полегшення за рахунок прямого лазерного кола |
-| **Струм бортової шини** | 2.5 кА | 22.2 кА @ 100 кВ | Необхідно для живлення гігаватних OPA-лазерів |
-| **Площа сонячних крил** | До 35 метрів | До 180 метрів | Тонкоплівкове перовськітне напилення на сітку |
-| **Маршрутизація струму** | Локальний буфер | Енергокільце ISLPL | Пряме перенаправлення надлишків на "Оазис" |
+| **Кількість супутників** | 8 одиниць | 90 одиниць | Перехід до безперервного планетарного покриття |
+| **Уніфікована вага ШСЗ** | **1200 кг** | **1200 кг** | Єдина легка платформа без важких батарей |
+| **Режим роботи з енергією** | Пряма ретрансляція | Ройова мережа ISLPL | Миттєвий транзит «сонце-в-лазер» (ККД 99.9%) |
+| **Спосіб виведення на орбіту**| Ракета Falcon 9 | Самовиведення (LTHE) | Повна багаторазовість супутників («Космічне депо») |
+| **Маршрутизація надлишків** | Тестовий канал | Енергокільце ISLPL | Пряме скидання енергії на ректени «Оазис» |
 | **Час розгону капсули** | 45.0 секунд | 78.5 секунд | Збільшено для комфортного польоту людей |
 
 ---
