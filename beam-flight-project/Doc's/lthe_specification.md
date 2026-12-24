@@ -40,7 +40,7 @@ $$Q_{\text{thermal}} = \frac{250 \cdot 10^6 \cdot 0.942}{0.045} \approx 5.23 \cd
 | **Engine Propellant Type** | Cryogenic Hydrogen ($LH_2$) | Stored in vacuum-insulated tanks |
 | **Core Plasma Temperature** | 4200 K – 4500 K | Structural limit of the HfC-C matrix |
 | **Specific Impulse ($I_{\text{sp}}$)**| $\ge 1200$ seconds | Laser-thermal acceleration baseline |
-| **Maximum Thrust Output** | 35.5 kN (Alpha Class) | Optimized for a 50 kg capsule mass |
+| **Maximum Thrust Output** | 35.5 kN Beta/Gamma Class | 1.2 – 5.5 t capsule mass |
 | **Active Thrust Duration** | 45.0 seconds | Synchronized with SCES pulse buffer |
 | **Thermodynamic Efficiency** | 72.5% | Optical-to-kinetic energy conversion |
 | **Propulsion Module Mass** | $\le 42.0$ kg | Includes capillary cooling loops |
@@ -94,7 +94,7 @@ $$Q_{\text{thermal}} = \frac{250 \cdot 10^6 \cdot 0.942}{0.045} \approx 5.23 \cd
 | **Робоче тіло двигуна** | Кріогенний водень ($LH_2$) | Зберігання під тиском у вакуумних баках |
 | **Температура плазми в ядрі** | 4200 К – 4500 К | Межа стійкості конструкції HfC-C |
 | **Питомий імпульс ($I_{\text{sp}}$)** | $\ge 1200$ секунд | Еквівалент лазерно-термічного розгону |
-| **Максимальна тяга двигуна** | 35.5 кН (Клас «Альфа») | Розраховано під масу капсули 50 кг |
+| **Максимальна тяга двигуна** | 35.5 кН (Клас бета/гамма) | Розраховано під 1.2 – 5.5 т вага капсули |
 | **Час активної роботи (Тяга)**| 45.0 секунд | Синхронізовано з імпульсом буфера SCES |
 | **ККД термодинамічної конверсії**| 72.5% | Ефективність перетворення світла в імпульс |
 | **Маса рушійного модуля** | $\le 42.0$ кг | Включає капілярну систему охолодження |
