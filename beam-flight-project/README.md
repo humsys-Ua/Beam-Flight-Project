@@ -42,7 +42,7 @@ The ecosystem integrates five synchronized layers:
 
 ## 3. ALL-REFLECTIVE COMMON-PATH DICHROIC OPTICS (`OAP` + `ADAOS` + `WDSS`)
 * **Common-Path Dichroic Injection:** The `WDSS` pilot laser (532 nm) and high-power IR laser (1064 nm) are merged onto a single coaxial optical axis via a **dichroic beam combiner** directly at the emitter output (`Doc's/beam&wdss.md`). Both beams traverse the exact same mirror chain, enabling 100% compensation for atmospheric turbulence ($C_n^2$) and mirror thermal drift.
-* **Zero-Lens Optical Path:** Both terrestrial and orbital high-energy optical trains are **100% reflective** (no refractive exit lenses), eliminating glass absorption, preventing thermal lensing distortion under multi-megawatt pulse-periodic loads ($	\tau < 10^{-9}	\text{ s}$), and allowing direct backside cryogenic cooling of every mirror.
+* **Zero-Lens Optical Path:** Both terrestrial and orbital high-energy optical trains are **100% reflective** (no refractive exit lenses), eliminating glass absorption, preventing thermal lensing distortion under multi-megawatt pulse-periodic loads ($\tau < 10^{-9}	\text{ s}$), and allowing direct backside cryogenic cooling of every mirror.
 * **Off-Axis Parabolic (`OAP`) Geometry & Piezo Focusing:** Eliminates central secondary-mirror obscuration, achieving 100% aperture efficiency. All internal mirrors and the segmented hexagonal `RB-SiC` primary mirror (**ADAOS**) are driven by high-frequency **piezo-actuators** in a **5 kHz** closed loop with **WDSS** to dynamically adjust focal length on the moving capsule.
 
 ---
@@ -120,7 +120,7 @@ Any commercial replication, manufacturing, or deployment requires a signed bilat
 ### 2.1. Старт «Лазерна Колиска» та двоступеневий підйом (0–115 км)
 * **Лазерна левітація:** Усередині підземної шахти (50–100 м) наземний лазер подає 10–15% потужності, випаровуючи рідкий водень ($LH_2$) для виведення капсули у стан нульової плавучості ($\pm 0.5$ мм). Після перевірки оптичного захоплення (1.5–2.0 с, допуск $\le 0.01$ мм) захвати розмикаються, і лазер виходить на робочу потужність.
 * **Етап 1 (0–12 км, вертикальний прорив):** Наземний комплекс розганяє капсулу вертикально крізь тропосферу за допомогою **лазерно-теплового водневого двигуна (LTHE)** ($I_{	\text{sp}} \ge 1200$ с, вихлоп — чиста водяна пара).
-* **Хендловер 0.000 с та Етап 2 (12–115 км):** На висоті 12 км оптичне захоплення безрозривно (*Make-Before-Break*, затримка `0.000 с`) передається орбітальному угрупованню. Використовуючи систему **поза-проекційного старту (OPALS)** з розділенням векторів (кут нахилу променя до $	\theta = 50^\circ$), капсула розганяється до **15 Мах (~5150 м/с)** у нижній термосфері.
+* **Хендловер 0.000 с та Етап 2 (12–115 км):** На висоті 12 км оптичне захоплення безрозривно (*Make-Before-Break*, затримка `0.000 с`) передається орбітальному угрупованню. Використовуючи систему **поза-проекційного старту (OPALS)** з розділенням векторів (кут нахилу променя до $\theta = 50^\circ$), капсула розганяється до **15 Мах (~5150 м/с)** у нижній термосфері.
 
 ### 2.2. Гасіння плазми та зелені маяки (532 нм)
 * Для подолання електромагнітного блек-ауту на гіперзвуку капсула впорскує в носову точку електронегативні охолоджувальні гази (типу $SF_6$), які зв'язують вільні електрони плазми.
@@ -136,7 +136,7 @@ Any commercial replication, manufacturing, or deployment requires a signed bilat
 
 ## 3. ПОВНІСТЮ ДЗЕРКАЛЬНА ДИХРОЇЧНА ОПТИКА (`OAP` + `ADAOS` + `WDSS`)
 * **Спільний дихроїчний тракт (`Common-Path Dichroic Injection`):** Діагностичний пілот-лазер `WDSS` (532 нм) та силовий ІЧ-лазер (1064 нм) зводяться на одну оптичну вісь **дихроїчним змішувачем** безпосередньо на виході з джерел (`Doc's/beam&wdss.md`). Це гарантує 100% компенсацію не лише атмосферної турбулентності ($C_n^2$), а й теплового дрифту самих дзеркал.
-* **Відмова від вихідних лінз (Zero-Lens Optical Path):** Оптичний тракт на Землі та на орбіті є **100% дзеркальним** і не містить заломлюючих лінз. У поєднанні з імпульсно-періодичним режимом ($	\tau < 10^{-9}	\text{ с}$) це виключає поглинання мегаватної енергії у склі та ефект теплової лінзи, дозволяючи охолоджувати кожне дзеркало з тильного боку.
+* **Відмова від вихідних лінз (Zero-Lens Optical Path):** Оптичний тракт на Землі та на орбіті є **100% дзеркальним** і не містить заломлюючих лінз. У поєднанні з імпульсно-періодичним режимом ($\tau < 10^{-9}	\text{ с}$) це виключає поглинання мегаватної енергії у склі та ефект теплової лінзи, дозволяючи охолоджувати кожне дзеркало з тильного боку.
 * **Позаосьова геометрія (`OAP`) та фокусування на п'єзоактуаторах:** Усуває центральне екранування, забезпечує 100% ККД апертури та захищає лазери від зворотного відбиття. Усі внутрішні дзеркала та головне сегментоване дзеркало з карбіду кремнію (**ADAOS**) встановлені на високочастотних **п'єзоактуаторах** (контур **5 кГц** із датчиком **WDSS**), які динамічно змінюють кривизну поверхні, одночасно **фокусуючи промінь на рухомій капсулі без лінз** та усуваючи атмосферні спотворення.
 
 ---
