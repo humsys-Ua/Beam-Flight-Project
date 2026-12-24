@@ -25,8 +25,8 @@ The ecosystem integrates five synchronized layers:
 
 ### 2.1. "Laser Cradle" Launch & Two-Stage Ascent (0–115 km)
 * **Laser Cradle Levitation:** Inside a 50–100 m subterranean shaft, the ground laser fires at 10–15% power, vaporizing Just-in-Time liquid hydrogen ($LH_2$) to achieve zero-buoyancy levitation ($\pm 0.5$ mm). Following a 1.5–2.0 s automated optical lock check ($\le 0.01$ mm tolerance), clamps release and the ground laser ramps to full power.
-* **Stage 1 (0–12 km Vertical Breakthrough):** The ground complex accelerates the capsule vertically through the dense troposphere via the onboard **Laser-Thermal Hydrogen Engine (LTHE)** ($I_{	ext{sp}} \ge 1200$ s, pure water vapor exhaust).
-* **0.000s Handover & Stage 2 (12–115 km):** At 12 km, optical lock transfers seamlessly (*Make-Before-Break*, `0.000s` gap) to the orbital constellation. Using **Off-Projection Angular Launch (OPALS)** vector decoupling (up to $	heta = 50^\circ$ slant angle), the capsule accelerates to **Mach 15 (~5,150 m/s)** in the lower thermosphere.
+* **Stage 1 (0–12 km Vertical Breakthrough):** The ground complex accelerates the capsule vertically through the dense troposphere via the onboard **Laser-Thermal Hydrogen Engine (LTHE)** ($I_{	\text{sp}} \ge 1200$ s, pure water vapor exhaust).
+* **0.000s Handover & Stage 2 (12–115 km):** At 12 km, optical lock transfers seamlessly (*Make-Before-Break*, `0.000s` gap) to the orbital constellation. Using **Off-Projection Angular Launch (OPALS)** vector decoupling (up to $	\theta = 50^\circ$ slant angle), the capsule accelerates to **Mach 15 (~5,150 m/s)** in the lower thermosphere.
 
 ### 2.2. Plasma Quenching & Green Beacons (532 nm)
 * To eliminate hypersonic electromagnetic blackout, the capsule injects electronegative cooling gases (e.g., $SF_6$) at its blunt nose stagnation point to bind free plasma electrons.
@@ -42,7 +42,7 @@ The ecosystem integrates five synchronized layers:
 
 ## 3. ALL-REFLECTIVE COMMON-PATH DICHROIC OPTICS (`OAP` + `ADAOS` + `WDSS`)
 * **Common-Path Dichroic Injection:** The `WDSS` pilot laser (532 nm) and high-power IR laser (1064 nm) are merged onto a single coaxial optical axis via a **dichroic beam combiner** directly at the emitter output (`Doc's/beam&wdss.md`). Both beams traverse the exact same mirror chain, enabling 100% compensation for atmospheric turbulence ($C_n^2$) and mirror thermal drift.
-* **Zero-Lens Optical Path:** Both terrestrial and orbital high-energy optical trains are **100% reflective** (no refractive exit lenses), eliminating glass absorption, preventing thermal lensing distortion under multi-megawatt pulse-periodic loads ($	au < 10^{-9}	ext{ s}$), and allowing direct backside cryogenic cooling of every mirror.
+* **Zero-Lens Optical Path:** Both terrestrial and orbital high-energy optical trains are **100% reflective** (no refractive exit lenses), eliminating glass absorption, preventing thermal lensing distortion under multi-megawatt pulse-periodic loads ($	\tau < 10^{-9}	\text{ s}$), and allowing direct backside cryogenic cooling of every mirror.
 * **Off-Axis Parabolic (`OAP`) Geometry & Piezo Focusing:** Eliminates central secondary-mirror obscuration, achieving 100% aperture efficiency. All internal mirrors and the segmented hexagonal `RB-SiC` primary mirror (**ADAOS**) are driven by high-frequency **piezo-actuators** in a **5 kHz** closed loop with **WDSS** to dynamically adjust focal length on the moving capsule.
 
 ---
@@ -52,7 +52,7 @@ The ecosystem integrates five synchronized layers:
 ### 4.1. Unified 1,200 kg Relay Satellites & Spherical Receiver Turret
 * **Standardized 1,200 kg Battery-Free Platform:** All constellation satellites have a unified mass of **1,200 kg** and operate exclusively as real-time optical power relays without heavy battery banks—carrying only a compact **SCES** supercapacitor buffer to smooth microsecond switching transients.
 * **Spherical-Faceted Receiver Turret (360°×180°):** The outer shell of the rotating turret is built as a geodesic dome of flat hexagonal photovoltaic segments (`InGaAs` on liquid-cooled `RB-SiC`). It receives multi-angle `ISLPL` laser streams from sunlit constellation nodes, sums them into a unified DC bus, and emits a single concentrated beam through the turret's `OAP` aperture.
-* **Dichroic Beacon Windows & Flat-Top Shaping:** Each receiver dome segment houses a central **532 nm green beacon** protected by a **dichroic micro-window** (transmitting 532 nm outward while reflecting 99.9% of incoming 1064 nm flux), paired with a uniform **Flat-Top** beam intensity profile and 5 kHz optical handshake ($\le 0.1	ext{ ms}$ hardware cutoff).
+* **Dichroic Beacon Windows & Flat-Top Shaping:** Each receiver dome segment houses a central **532 nm green beacon** protected by a **dichroic micro-window** (transmitting 532 nm outward while reflecting 99.9% of incoming 1064 nm flux), paired with a uniform **Flat-Top** beam intensity profile and 5 kHz optical handshake ($\le 0.1	\text{ ms}$ hardware cutoff).
 * **Phased Altitude Layering & LTHE Self-Deployment:** Deployment starts flexibly with an initial 8-satellite orbital springboard at 500 km covering populated hubs (bypassing poles), while subsequent **1,200 kg** nodes ascend autonomously via onboard `LTHE` engines onto **10 km altitude shells (500 / 510 / 520+ km)** and return to subterranean shafts for servicing.
 
 ### 4.2. The "Oasis" Agro-Voltaic Downlink (5.8 GHz)
@@ -119,8 +119,8 @@ Any commercial replication, manufacturing, or deployment requires a signed bilat
 
 ### 2.1. Старт «Лазерна Колиска» та двоступеневий підйом (0–115 км)
 * **Лазерна левітація:** Усередині підземної шахти (50–100 м) наземний лазер подає 10–15% потужності, випаровуючи рідкий водень ($LH_2$) для виведення капсули у стан нульової плавучості ($\pm 0.5$ мм). Після перевірки оптичного захоплення (1.5–2.0 с, допуск $\le 0.01$ мм) захвати розмикаються, і лазер виходить на робочу потужність.
-* **Етап 1 (0–12 км, вертикальний прорив):** Наземний комплекс розганяє капсулу вертикально крізь тропосферу за допомогою **лазерно-теплового водневого двигуна (LTHE)** ($I_{	ext{sp}} \ge 1200$ с, вихлоп — чиста водяна пара).
-* **Хендловер 0.000 с та Етап 2 (12–115 км):** На висоті 12 км оптичне захоплення безрозривно (*Make-Before-Break*, затримка `0.000 с`) передається орбітальному угрупованню. Використовуючи систему **поза-проекційного старту (OPALS)** з розділенням векторів (кут нахилу променя до $	heta = 50^\circ$), капсула розганяється до **15 Мах (~5150 м/с)** у нижній термосфері.
+* **Етап 1 (0–12 км, вертикальний прорив):** Наземний комплекс розганяє капсулу вертикально крізь тропосферу за допомогою **лазерно-теплового водневого двигуна (LTHE)** ($I_{	\text{sp}} \ge 1200$ с, вихлоп — чиста водяна пара).
+* **Хендловер 0.000 с та Етап 2 (12–115 км):** На висоті 12 км оптичне захоплення безрозривно (*Make-Before-Break*, затримка `0.000 с`) передається орбітальному угрупованню. Використовуючи систему **поза-проекційного старту (OPALS)** з розділенням векторів (кут нахилу променя до $	\theta = 50^\circ$), капсула розганяється до **15 Мах (~5150 м/с)** у нижній термосфері.
 
 ### 2.2. Гасіння плазми та зелені маяки (532 нм)
 * Для подолання електромагнітного блек-ауту на гіперзвуку капсула впорскує в носову точку електронегативні охолоджувальні гази (типу $SF_6$), які зв'язують вільні електрони плазми.
@@ -136,7 +136,7 @@ Any commercial replication, manufacturing, or deployment requires a signed bilat
 
 ## 3. ПОВНІСТЮ ДЗЕРКАЛЬНА ДИХРОЇЧНА ОПТИКА (`OAP` + `ADAOS` + `WDSS`)
 * **Спільний дихроїчний тракт (`Common-Path Dichroic Injection`):** Діагностичний пілот-лазер `WDSS` (532 нм) та силовий ІЧ-лазер (1064 нм) зводяться на одну оптичну вісь **дихроїчним змішувачем** безпосередньо на виході з джерел (`Doc's/beam&wdss.md`). Це гарантує 100% компенсацію не лише атмосферної турбулентності ($C_n^2$), а й теплового дрифту самих дзеркал.
-* **Відмова від вихідних лінз (Zero-Lens Optical Path):** Оптичний тракт на Землі та на орбіті є **100% дзеркальним** і не містить заломлюючих лінз. У поєднанні з імпульсно-періодичним режимом ($	au < 10^{-9}	ext{ с}$) це виключає поглинання мегаватної енергії у склі та ефект теплової лінзи, дозволяючи охолоджувати кожне дзеркало з тильного боку.
+* **Відмова від вихідних лінз (Zero-Lens Optical Path):** Оптичний тракт на Землі та на орбіті є **100% дзеркальним** і не містить заломлюючих лінз. У поєднанні з імпульсно-періодичним режимом ($	\tau < 10^{-9}	\text{ с}$) це виключає поглинання мегаватної енергії у склі та ефект теплової лінзи, дозволяючи охолоджувати кожне дзеркало з тильного боку.
 * **Позаосьова геометрія (`OAP`) та фокусування на п'єзоактуаторах:** Усуває центральне екранування, забезпечує 100% ККД апертури та захищає лазери від зворотного відбиття. Усі внутрішні дзеркала та головне сегментоване дзеркало з карбіду кремнію (**ADAOS**) встановлені на високочастотних **п'єзоактуаторах** (контур **5 кГц** із датчиком **WDSS**), які динамічно змінюють кривизну поверхні, одночасно **фокусуючи промінь на рухомій капсулі без лінз** та усуваючи атмосферні спотворення.
 
 ---
@@ -146,7 +146,7 @@ Any commercial replication, manufacturing, or deployment requires a signed bilat
 ### 4.1. Уніфіковані супутники-ретранслятори 1200 кг та башта-приймач
 * **Єдиний стандарт 1200 кг без акумуляторів:** Усі супутники мають стандартизовану масу **1200 кг** і працюють виключно в режимі прямої ретрансляції енергії в реальному часі — на борту встановлено лише компактний суперконденсаторний буфер **SCES** для згладжування мікросекундних стрибків при комутації променів.
 * **Сферично-гранована башта-приймач (360°×180°):** Зовнішня оболонка поворотної башти супутника виконана у вигляді геодезичного купола з плоских шестикутних фотоелектричних сегментів (`InGaAs` на підкладці `RB-SiC`). Башта одночасно приймає лазерні потоки (`ISLPL`) від супутників сонячної дуги під будь-яким кутом, підсумовує їх у постійний струм (`DC`) та формує єдиний вихідний промінь через безтіньову оптику `OAP`.
-* **Захист маяків 532 нм та профіль `Flat-Top`:** У центрі кожного сегмента купола встановлено зелений маяк (532 нм), закритий **дихроїчним мікро-вікном** (пропускає 532 нм назовні, але відбиває 99.9% вхідного потоку 1064 нм). Випромінювач формує рівномірний пучок профілю **Flat-Top** і контролюється зворотним зв'язком 5 кГц (аварійна відсічка за $\le 0.1	ext{ мс}$).
+* **Захист маяків 532 нм та профіль `Flat-Top`:** У центрі кожного сегмента купола встановлено зелений маяк (532 нм), закритий **дихроїчним мікро-вікном** (пропускає 532 нм назовні, але відбиває 99.9% вхідного потоку 1064 нм). Випромінювач формує рівномірний пучок профілю **Flat-Top** і контролюється зворотним зв'язком 5 кГц (аварійна відсічка за $\le 0.1	\text{ мс}$).
 * **Висотне ешелонування та самовиведення на LTHE:** Розгортання стартує з 8 опорних супутників («орбітального трампліна») на висоті 500 км над густонаселеними регіонами (оминаючи полюси). Наступні **1200-кг** апарати підіймаються самостійно на двигунах `LTHE` на ешелони з кроком **10 км (500 / 510 / 520+ км)** та повертаються у шахту для техобслуговування («Космічне депо»).
 
 ### 4.2. Агровольтаїчний даунлінк «Оазис» (5.8 ГГц)
