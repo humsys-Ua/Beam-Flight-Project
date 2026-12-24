@@ -26,11 +26,11 @@ class BeamFlightMissionControl:
         self.target_altitude_m = 115000.0  # 115 км крейсерська висота
         self.target_mach = 15.0
         
-        # Фізичні параметри апарату зі специфікацій TS-LTHE-2026-004
-        self.dry_mass_kg = 50.0            # Маса чистого корисного вантажу дрона
-        self.fuel_mass_kg = 200.0          # Запас кріогенного LH2 на борту
+        # Фізичні параметри апарату класу Beta зі специфікацій TS-LTHE-2026-004
+        self.dry_mass_kg = 1200.0          # Маса капсули класу Beta (1.2 т)
+        self.fuel_mass_kg = 380.0          # Запас кріогенного LH2 на борту (з резервом на посадку)
         self.capsule_mass_kg = self.dry_mass_kg + self.fuel_mass_kg
-        
+
         self.lthe_thrust_n = 35500.0       # Максимальна тяга двигуна 35.5 кН
         self.lthe_mass_flow_rate = 3.01    # Витрата водню 3.01 кг/с
         
