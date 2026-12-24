@@ -15,7 +15,7 @@ The `Core` directory contains the Python and Rust conceptual telemetry suite for
 
 ### 1.1. Script Interdependency Matrix
 *   `slo_grid.py`: **Orbital Power-Net Telemetry.** Simulates the 90-satellite constellation (unified **1,200 kg** battery-free relay nodes across 500 / 510 / 520+ km altitude shells), tracking orbital laser reverse braking (110 km → 12 km) and stationary subterranean shaft MHD energy recovery (4.5 T `ReBCO` coils, 24.5 MW return).
-*   `beam-flight-project.py`: **Two-Stage Ascent Telemetry.** Simulates vertical tropospheric breakthrough (0–12 km via terrestrial laser + onboard `LTHE` at $I_{	ext{sp}} \ge 1200	ext{ s}$) and `0.000 s` Make-Before-Break handover to orbital relay nodes up to 115 km (configured for Beta-class 1,200 kg freight capsules).
+*   `beam-flight-project.py`: **Two-Stage Ascent Telemetry.** Simulates vertical tropospheric breakthrough (0–12 km via terrestrial laser + onboard `LTHE` at $I_{\text{sp}} \ge 1200\text{ s}$) and `0.000 s` Make-Before-Break handover to orbital relay nodes up to 115 km (configured for Beta-class 1,200 kg freight capsules).
 *   `beam_flight_complete_mission.py`: **Integrated Mission & Counter-Laser Simulator.** Models `ADAOS` beam jitter, activation of the capsule's **1.5 MW counter-laser leader beam** (piercing the hypersonic bow-shock plasma sheath above Mach 5 to prevent optical breakdown from the 250 MW main beam), and automatic fallback to 5.8 GHz Oasis microwave downlinks.
 *   `beam_max_passenger_core.py`: **Passenger `LSM` Safety & Deceleration Controller.** Models emergency ejection and aerodynamic recovery for the 5.5-ton Gamma-class passenger capsule, enforcing G-force smoothing (`1.5G – 4.0G`) and Life Support Module (`LSM`) failsafes.
 *   `beam-flight+oasis_project.py`: **Oasis Grid Linker.** Models surplus orbital power redirection via nadir 5.8 GHz phased-array antennas to terrestrial agro-voltaic rectennas (up to 2.5 GW baseload export per hub and -12°C to -15°C sand cooling).
@@ -60,7 +60,7 @@ python beam_flight_complete_mission.py
 ```bash
 python beam_max_passenger_core.py
 ```
-*Expected Output:* Matplotlib telemetry plots illustrating altitude descent, Mach profile, and passenger G-force limits ($\le 4.0	ext{ G}$).
+*Expected Output:* Matplotlib telemetry plots illustrating altitude descent, Mach profile, and passenger G-force limits ($\le 4.0\text{ G}$).
 
 ### 3.4. Running the Orbital Grid (`SLO`) Energy Audit
 ```bash
@@ -88,7 +88,7 @@ python slo_grid.py
 
 ### 1.1. Опис архітектурних модулів (Скриптів)
 *   `slo_grid.py`: **Аудит орбітальної мережі «Power-Net».** Моделює енергобаланс угруповання з 90 уніфікованих супутників-ретрансляторів масою **1200 кг** (без важких батарей, ешелони 500 / 510 / 520+ км), орбітальне лазерне гальмування (110 км → 12 км) та підземну МГД-рекуперацію в шахті (котушки `ReBCO` 4.5 Тл, повернення 24.5 МВт).
-*   `beam-flight-project.py`: **Симулятор двоступеневого підйому.** Моделює вертикальний прорив тропосфери (0–12 км на наземному лазері та двигуні `LTHE` із $I_{	ext{sp}} \ge 1200	ext{ с}$), безрозривний хендловер (`0.000 с`) на висоті 12 км та розгін у термосфері до 115 км (налаштовано під вантажну капсулу класу Beta, 1200 кг).
+*   `beam-flight-project.py`: **Симулятор двоступеневого підйому.** Моделює вертикальний прорив тропосфери (0–12 км на наземному лазері та двигуні `LTHE` із $I_{\text{sp}} \ge 1200\text{ с}$), безрозривний хендловер (`0.000 с`) на висоті 12 км та розгін у термосфері до 115 км (налаштовано під вантажну капсулу класу Beta, 1200 кг).
 *   `beam_flight_complete_mission.py`: **Інтегрований симулятор місії та зустрічного лазера.** Моделює тремтіння дзеркал `ADAOS`, увімкнення **зустрічного коаксіального променя капсули (1.5 МВт)** на швидкості понад 5 Мах (для пробиття ударної плазми та захисту від плазмового удару основного потоку 250 МВт) і повернення до трансляції 5.8 ГГц на «Оазис».
 *   `beam_max_passenger_core.py`: **Контролер безпеки пасажирського модуля `LSM`.** Моделює аварійний відстріл та спуск 5.5-тонної капсули класу Gamma з утриманням цивільних перевантажень у межах `1.5G – 4.0G`.
 *   `beam-flight+oasis_project.py`: **Інтеграційний модуль «Оазис».** Моделює перенаправлення надлишків орбітальної енергії через надірну ФАР-антену 5.8 ГГц на наземні ректени (до 2.5 ГВт на хаб та охолодження піску на 12–15°C).
@@ -133,7 +133,7 @@ python beam_flight_complete_mission.py
 ```bash
 python beam_max_passenger_core.py
 ```
-*Результат:* Побудова синхронізованих графіків висоти, числа Маху та перевантажень ($\le 4.0	ext{ G}$).
+*Результат:* Побудова синхронізованих графіків висоти, числа Маху та перевантажень ($\le 4.0\text{ G}$).
 
 ### 3.4. Енергетичний аудит орбітальної мережі (`SLO`)
 ```bash
