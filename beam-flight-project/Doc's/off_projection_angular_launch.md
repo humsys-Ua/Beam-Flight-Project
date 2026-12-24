@@ -27,7 +27,7 @@ To achieve a strictly vertical thrust vector ($\vec{F}_{\text{net}} = F_z \hat{k
 $$F_{\text{lateral}} = F_{\text{thrust}} \cdot \sin(\phi_{\text{nozzle}}) - P_{\text{asym}} \cdot A_{\text{core}}$$
 
 Where:
-- $F_{\text{thrust}} = 35.5 \text{ kN}$ (Nominal LTHE design thrust for the Alpha class capsule) [lthe_specification.md].
+- $F_{\text{thrust}} = 35.5 \text{ kN}$ (Nominal LTHE design thrust for the Beta/Gamma class capsule) [lthe_specification.md].
 - $\phi_{\text{nozzle}} = 8.35^{\circ}$ (Dynamic internal magnetic nozzle deflection angle managed by ReBCO coils).
 - $P_{\text{asym}} = 1.85 \text{ MPa}$ (Controlled pressure differential generated across the chamber diameter).
 - $A_{\text{core}} = 0.0028 \text{ m}^2$ (Effective internal cross-sectional interaction zone).
@@ -75,7 +75,7 @@ $$F_{\text{lateral}} = (35500 \cdot \sin(8.35^{\circ})) - (1850000 \cdot 0.0028)
 $$F_{\text{lateral}} = F_{\text{thrust}} \cdot \sin(\phi_{\text{nozzle}}) - P_{\text{asym}} \cdot A_{\text{core}}$$
 
 Де:
-- $F_{\text{thrust}} = 35.5 \text{ кН}$ (Номінальна тяга двигуна LTHE для капсул класу Alpha) [lthe_specification.md].
+- $F_{\text{thrust}} = 35.5 \text{ кН}$ (Номінальна тяга двигуна LTHE для капсул класу Beta/Gamma class) [lthe_specification.md].
 - $\phi_{\text{nozzle}} = 8.35^{\circ}$ (Динамічний кут відхилення магнітного сопла, що керується котушками ReBCO).
 - $P_{\text{asym}} = 1.85 \text{ МПа}$ (Контрольований перепад тиску, що створюється по діаметру камери).
 - $A_{\text{core}} = 0.0028 \text{ м}^2$ (Ефективна площа внутрішньої зони поперечної взаємодії).
