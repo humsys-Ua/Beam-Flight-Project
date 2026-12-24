@@ -26,7 +26,7 @@ The ecosystem integrates five synchronized layers:
 ### 2.1. "Laser Cradle" Launch & Two-Stage Ascent (0–115 km)
 * **Laser Cradle Levitation:** Inside a 50–100 m subterranean shaft, the ground laser fires at 10–15% power, vaporizing Just-in-Time liquid hydrogen ($LH_2$) to achieve zero-buoyancy levitation ($\pm 0.5$ mm). Following a 1.5–2.0 s automated optical lock check ($\le 0.01$ mm tolerance), clamps release and the ground laser ramps to full power.
 * **Stage 1 (0–12 km Vertical Breakthrough):** The ground complex accelerates the capsule vertically through the dense troposphere via the onboard **Laser-Thermal Hydrogen Engine (LTHE)** ($I_{	\text{sp}} \ge 1200$ s, pure water vapor exhaust).
-* **0.000s Handover & Stage 2 (12–115 km):** At 12 km, optical lock transfers seamlessly (*Make-Before-Break*, `0.000s` gap) to the orbital constellation. Using **Off-Projection Angular Launch (OPALS)** vector decoupling (up to $	\theta = 50^\circ$ slant angle), the capsule accelerates to **Mach 15 (~5,150 m/s)** in the lower thermosphere.
+* **0.000s Handover & Stage 2 (12–115 km):** At 12 km, optical lock transfers seamlessly (*Make-Before-Break*, `0.000s` gap) to the orbital constellation. Using **Off-Projection Angular Launch (OPALS)** vector decoupling (up to $\theta = 50^\circ$ slant angle), the capsule accelerates to **Mach 15 (~5,150 m/s)** in the lower thermosphere.
 
 ### 2.2. Plasma Quenching & Green Beacons (532 nm)
 * To eliminate hypersonic electromagnetic blackout, the capsule injects electronegative cooling gases (e.g., $SF_6$) at its blunt nose stagnation point to bind free plasma electrons.
